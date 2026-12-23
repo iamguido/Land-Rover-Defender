@@ -9027,6 +9027,396 @@
         "from": 2026,
         "to": 2026
       }
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0347"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0347_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Boost actuator bank 2 measured position (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0533"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0533_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Boost actuator bank 2 command (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03F0"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_03F0_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Turbo shut-off valve opening requested (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03F1"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_03F1_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Turbo shut-off valve opening measured (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0504"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0504_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Corrected intake manifold absolute pressure (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03F8"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 25,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_03F8_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Exhaust gas temperature B2 S2 (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03E9"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_03E9_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Exhaust gas temperature B2 S2 sensor voltage (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0316"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 25,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0316_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Intake camshaft actuator duty cycle (raw B0)",
+          "description": "MY2026 experimental candidate; source: Discovery Sport Ingenium I4 diesel workshop data logger (https://www.lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "052E"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 25,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_052E_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST EGR valve position bank 1 (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "052F"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_052F_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST EGR valve position bank 2 (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0525"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0525_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST EGR bank 2 command (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03C5"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_03C5_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST EGR cooler bypass valve duty cycle (raw B0)",
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "795",
+      "rax": "79D",
+      "cmd": {
+        "22": "D903"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 90,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_795_D903_B0",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Rear differential clutch operational zero position (raw B0)",
+          "description": "MY2026 experimental candidate; source: JLR SSM75898 (2023), Defender L663 AJ20D6H (https://static.nhtsa.gov/odi/tsbs/2023/MC-10231448-0001.pdf); Defender workshop manual calls this operational zero position (https://www.lrdefender.org/rear_drive_axle_and_differential_diagnosis_and_testing-487.html). Do not assume a percentage of clutch life. RDCM address inferred from existing Velar candidates. First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "733",
+      "rax": "73B",
+      "cmd": {
+        "22": "9A42"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 45,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_733_9A42_B0",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Front evaporator target temperature (raw B0)",
+          "description": "MY2026 experimental candidate; source: JLR SSM76328 (2025), Defender L663 / Discovery L462 (https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
+    },
+    {
+      "hdr": "733",
+      "rax": "73B",
+      "cmd": {
+        "22": "9A43"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 45,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_733_9A43_B0",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Front evaporator calculated superheat (raw B0)",
+          "description": "MY2026 experimental candidate; source: JLR SSM76328 (2025), Defender L663 / Discovery L462 (https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+        }
+      ]
     }
   ]
 }
