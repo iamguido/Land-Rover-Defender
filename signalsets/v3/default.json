@@ -9417,6 +9417,1046 @@
           "description": "MY2026 experimental candidate; source: JLR SSM76328 (2025), Defender L663 / Discovery L462 (https://static.nhtsa.gov/odi/tsbs/2025/MC-11019092-0001.pdf). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
         }
       ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0302"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0302_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0302 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0303"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0303_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0303 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0305"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0305_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0305 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0306"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0306_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0306 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0308"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0308_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0308 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0501"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0501_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0501 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0502"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0502_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0502 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0503"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0503_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0503 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0505"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0505_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0505 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0506"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0506_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0506 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0507"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0507_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0507 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0508"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0508_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0508 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0601"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0601_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0601 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0602"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0602_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0602 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0603"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0603_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0603 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0604"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0604_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0604 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0605"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0605_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0605 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0606"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_0606_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 0606 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4801"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4801_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4801 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4802"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4802_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4802 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4803"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4803_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4803 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4804"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4804_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4804 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4805"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4805_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4805 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "4806"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E0_4806_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST PCM DID 4806 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under PCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E01"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E01_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E01 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E02"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E02_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E02 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E03"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E03_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E03 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E04"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E04_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E04 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E05"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E05_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E05 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E06"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E06_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E06 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E07"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E07_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E07 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1E08"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1E08_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1E08 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F01"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F01_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F01 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F02"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F02_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F02 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F03"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F03_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F03 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F04"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F04_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F04 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F05"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F05_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F05 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F06"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F06_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F06 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F07"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F07_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F07 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
+    },
+    {
+      "hdr": "7E1",
+      "rax": "7E9",
+      "cmd": {
+        "22": "1F08"
+      },
+      "filter": {
+        "from": 2026,
+        "to": 2026
+      },
+      "dbg": true,
+      "freq": 120,
+      "signals": [
+        {
+          "id": "DEFENDER_EXP_7E1_1F08_B0",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST TCM DID 1F08 (raw B0)",
+          "description": "JLR Data Hub public metadata catalog lists this DID under TCM (https://developer.jlr.com/catalog?category=diagnostics). Applicability to Defender MY2026, response length, meaning and scale are unverified; first byte is a raw probe only. Use complete scan response to validate."
+        }
+      ]
     }
   ]
 }
