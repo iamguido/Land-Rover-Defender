@@ -1440,7 +1440,7 @@
             "unit": "kilopascal"
           },
           "name": "Engine oil pressure",
-          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle."
+          "description": "MY2026 D200: 955 positive two-byte replies, raw unsigned BE16 range 101–721. Existing decoder is 1 kPa/bit. In 25 warm-idle RPM/pressure pairs (650–675 rpm, sump oil temperature at least 80 C, pressure sampled within 3 s of RPM), decoded values were 209–213 kPa. At two zero-RPM samples, pressure was 101 and 104 kPa, with nearby barometric readings of 102 and 101 kPa respectively. This strongly suggests absolute pressure rather than gauge pressure; the approximate differential at warm idle is 107–112 kPa. Do not treat the raw value as gauge pressure, subtract a fixed atmospheric offset, or use these data as a service-limit check. The isolated 721 kPa maximum was not independently confirmed. Source corroboration for the DID identity: Defender L663 Ingenium I4 2.0L diesel workshop procedure, Engine Oil Pressure Check, identifies 0415 as the raw oil pressure signal (not a D200-specific calibration): https://workshop-manuals.com/landrover/defender_l663_2020_2025/engine_mechanical/mechanical/engine_system_general_information_defender_l663/engine_system_general_information/diagnosis_and_testing/engine_ingenium_i4_2_0l_diesel_g2400948/ingenium_i4_2_0l_diesel_engine_oil_pressure_check/. Exact pressure reference and calibration require D200 service data or independent gauge validation."
         }
       ]
     },
@@ -2004,7 +2004,7 @@
             "unit": "percent"
           },
           "name": "Oil pump solenoid position",
-          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle."
+          "description": "MY2026 D200: 443 positive one-byte replies, raw 66–190; existing B0*100/255 decoder gives 25.9–74.5%. Warm idle samples were approximately 71–75%, with nearby engine-off samples around 26–27%. This supports a state-dependent control signal. The Defender L663 Ingenium I6 3.0L petrol workshop diagnostic procedure for P06DB-11 identifies DID 05A4 as Oil Pump Control - Solenoid Position; it is corroboration of the DID identity, not proof of the diesel calibration. Percent scaling and whether this represents command, duty cycle or position feedback remain unverified. It must not be interpreted as measured oil flow or used alone to diagnose pump condition."
         }
       ]
     },
@@ -5796,7 +5796,7 @@
             "unit": "offon"
           },
           "name": "TEST Low oil pressure switch",
-          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: 83 positive four-byte replies; the candidate bit (bix 22) remained zero even across the observed engine-off transition. Its meaning as a low oil pressure switch is not validated; do not rely on it as an oil pressure warning."
         }
       ],
       "filter": {
