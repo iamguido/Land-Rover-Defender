@@ -951,7 +951,7 @@
             "unit": "unknown"
           },
           "name": "Diesel particulate filter soot mass",
-          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle."
+          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle.\nMY2026 D200: 70 positive two-byte replies, existing decoder increases from 21.25 to 22.75 (unit not yet verified), consistent with an accumulating soot-related estimate. The near-simultaneous 0635 raw BE16 fluctuates and must not be assumed to be the same quantity without further evidence."
         }
       ]
     },
@@ -1520,7 +1520,20 @@
             "unit": "scalar"
           },
           "name": "Distance since last DPF regen",
-          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle."
+          "description": "Experimental MY2026: upstream definition retained; compatibility and scale not confirmed for this vehicle.\nMY2026 D200: 85 positive four-byte replies; raw BE32 146936–161525 (delta 14589). Candidate scale 1.5 m/bit gives 220.404–242.2875 km, delta 21.8835 km, consistent with the ECM odometer and the independently owner-corroborated oil-change distance counter, both +22 km; the raw counter stays constant once stationary. Independent MY2025 Evoque scan: 35 samples raw 67225–71692, delta 4467, or 6.7005 km with this scale, matching estimated trip distance 6.75 km and the +6 km quantized oil-change distance. The candidate scale is empirical, not a confirmed OEM conversion; the reset during an actual DPF regeneration has not been observed. Source DID identity: OBDb/Jaguar-F-PACE and existing Land Rover definitions."
+        },
+        {
+          "id": "DEFENDER_EXP_7E0_0434_KM",
+          "path": "Trips",
+          "fmt": {
+            "len": 32,
+            "max": 6442450.9425,
+            "mul": 3,
+            "div": 2000,
+            "unit": "kilometers"
+          },
+          "name": "TEST Distance since last DPF regeneration (candidate km)",
+          "description": "MY2026 D200: 85 positive four-byte replies; raw BE32 146936–161525 (delta 14589). Candidate scale 1.5 m/bit gives 220.404–242.2875 km, delta 21.8835 km, consistent with the ECM odometer and the independently owner-corroborated oil-change distance counter, both +22 km; the raw counter stays constant once stationary. Independent MY2025 Evoque scan: 35 samples raw 67225–71692, delta 4467, or 6.7005 km with this scale, matching estimated trip distance 6.75 km and the +6 km quantized oil-change distance. The candidate scale is empirical, not a confirmed OEM conversion; the reset during an actual DPF regeneration has not been observed. Source DID identity: OBDb/Jaguar-F-PACE and existing Land Rover definitions."
         }
       ]
     },
@@ -5848,7 +5861,7 @@
             "unit": "percent"
           },
           "name": "TEST Dilution of oil with fuel",
-          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200: all 4 observed requests rejected with 7F 22 31. MY2025 Evoque also rejected the DID in the reviewed scan. Candidate reference from Ford; no positive evidence for the D200 dilution estimate. Review of OBDb Defender, Discovery, Range Rover, Velar and Jaguar F-PACE signalsets and available matching forks revealed no alternate oil-dilution definition. Not a zero dilution reading."
         }
       ],
       "filter": {
@@ -7353,7 +7366,18 @@
             "unit": "scalar"
           },
           "name": "TEST Corrected intake manifold absolute pressure (raw B0)",
-          "description": "MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+          "description": "MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200: 83 positive one-byte replies, raw 76–226. In 12 late steady-idle pairs sampled within 5 seconds of SAE F40B, raw B0 and standard MAP in kPa agree within 1 kPa (mean absolute error 0.17 kPa), supporting a 1 kPa/bit absolute-pressure decoder. Dynamic samples can diverge due to different sampling times; corrected versus uncorrected pressure semantics and scale under load are not independently validated."
+        },
+        {
+          "id": "DEFENDER_EXP_7E0_0322_KPA",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "kilopascal"
+          },
+          "name": "TEST Corrected intake manifold absolute pressure (candidate)",
+          "description": "MY2026 D200: 83 positive one-byte replies, raw 76–226. In 12 late steady-idle pairs sampled within 5 seconds of SAE F40B, raw B0 and standard MAP in kPa agree within 1 kPa (mean absolute error 0.17 kPa), supporting a 1 kPa/bit absolute-pressure decoder. Dynamic samples can diverge due to different sampling times; corrected versus uncorrected pressure semantics and scale under load are not independently validated. Existing candidate identity from Discovery Sport Ingenium I4 diesel workshop data logger; D200 mapping remains experimental."
         }
       ],
       "filter": {
@@ -9360,7 +9384,18 @@
             "unit": "scalar"
           },
           "name": "TEST Corrected intake manifold absolute pressure (raw B0)",
-          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle."
+          "description": "MY2026 experimental candidate; source: Range Rover Sport 2014 workshop manual, DTC index (https://www.scribd.com/document/714813244/WSM-Range-Rover-Sport-2014-1-general-Information). First response payload byte only; full response required to determine encoding. Compatibility, exact meaning and scale are unverified on this vehicle.\nMY2026 D200: 83 positive two-byte replies; unsigned BE16 range 0–564. A zero value with the engine off while standard MAP remains near atmospheric pressure is inconsistent with a direct absolute-pressure interpretation at the existing B0 scale. Do not assign units or pressure semantics to this signal pending further evidence."
+        },
+        {
+          "id": "DEFENDER_EXP_7E0_0504_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST DID 0504 (raw BE16)",
+          "description": "MY2026 D200 observed two-byte positive payload. Raw diagnostic alias only; existing B0 candidate is retained, no physical interpretation established."
         }
       ]
     },
