@@ -5904,7 +5904,7 @@
             "unit": "kilometers"
           },
           "name": "TEST Distance since oil change",
-          "description": "MY2026 experimental; candidate from iamguido/Land-Rover-Range-Rover-Evoque. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values. Prior Evoque evidence: Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2, raw 4728–4734 (unsigned BE16), delta 6 agrees with estimated driven distance 6.75 km. Oil change event reference not verified.\nMY2026 D200 field observation: 41 positive two-byte replies; the raw counter rises from 101 to 123 while the same ECM odometer DD01 increases by 22 km and both counters then remain unchanged while stationary. This supports a 1 km/bit distance counter. A reset following an oil change has not been observed; the oil-change-specific meaning remains a hypothesis."
+          "description": "Field-validated on one MY2026 D200 Defender: 41 positive two-byte replies; the unsigned big-endian counter increased from 101 to 123 while the same ECM odometer DD01 increased by 22 km, and both remained unchanged while stationary. Scale: 1 km/bit. Vehicle owner independently confirmed that the reading represents distance since oil change. A reset during an oil service has not been directly observed. Prior Evoque MY2025 observations also support this scale (35 positive two-byte replies, raw 4728–4734, delta 6 agrees with estimated driven distance 6.75 km). Retain the MY2026 experimental filter until compatibility across vehicles is established. Source: iamguido/Land-Rover-Range-Rover-Evoque."
         }
       ]
     },
