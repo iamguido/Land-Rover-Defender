@@ -5734,7 +5734,7 @@
             "unit": "kilopascal"
           },
           "name": "TEST Engine oil pressure - desired",
-          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted."
+          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted.\nFull MY2026 D200 scan review: all 5 requests returned 7F 22 31; no positive replies. No D200-specific alternative target-pressure DID has been identified. Do not equate 0415 measured pressure or 05A4 solenoid data with the requested pressure."
         },
         {
           "id": "DEFENDER_EXP_7E0_05EF_B0",
@@ -5745,7 +5745,7 @@
             "unit": "scalar"
           },
           "name": "TEST Engine oil pressure - desired (raw B0)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted.\nFull MY2026 D200 scan review: all 5 requests returned 7F 22 31; no positive replies. No D200-specific alternative target-pressure DID has been identified. Do not equate 0415 measured pressure or 05A4 solenoid data with the requested pressure."
         },
         {
           "id": "DEFENDER_EXP_7E0_05EF_RAW16",
@@ -5756,7 +5756,7 @@
             "unit": "scalar"
           },
           "name": "TEST Engine oil pressure - desired (raw BE16)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated negative UDS responses 7F 22 31 (request out of range) observed with this ECU/session. Not supported in the tested conditions; polling interval increased to 120 seconds to reduce unnecessary requests. No session changes or security access attempted.\nFull MY2026 D200 scan review: all 5 requests returned 7F 22 31; no positive replies. No D200-specific alternative target-pressure DID has been identified. Do not equate 0415 measured pressure or 05A4 solenoid data with the requested pressure."
         }
       ],
       "filter": {
@@ -5878,7 +5878,20 @@
             "unit": "scalar"
           },
           "name": "TEST Time since oil change (raw 16-bit)",
-          "description": "MY2026 experimental; candidate from iamguido/Land-Rover-Range-Rover-Evoque. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values. Prior Evoque evidence: Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2, unsigned BE16 increased 5065–5066. Meaning, physical units and scaling remain unverified."
+          "description": "MY2026 experimental; candidate from iamguido/Land-Rover-Range-Rover-Evoque. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values. Prior Evoque evidence: Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2, unsigned BE16 increased 5065–5066. Meaning, physical units and scaling remain unverified.\nMY2026 D200: 42 positive two-byte replies, raw 262–264. The two consecutive increments occurred in observation windows separated by approximately 22.4 minutes (each window about 1 minute wide). The Ford-family formula raw*200/13107 (source leaves physical unit unknown) is consistent with elapsed days, giving 21.97 minutes per bit and 3.998–4.028 days in the observed scan. Calendar time versus accumulated engine/ignition runtime and the reference oil-change/reset event remain unverified. Source: https://github.com/OBDb/Ford-Kuga/blob/3030861dc19a64432052c19028afadf9f82ed00f/signalsets/v3/default.json."
+        },
+        {
+          "id": "DEFENDER_EXP_7E0_053F_ELAPSED_S",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 86400000,
+            "mul": 17280000,
+            "div": 13107,
+            "unit": "seconds"
+          },
+          "name": "TEST Time since oil change (elapsed time candidate)",
+          "description": "MY2026 D200: 42 positive two-byte replies, raw 262–264. The two consecutive increments occurred in observation windows separated by approximately 22.4 minutes (each window about 1 minute wide). The Ford-family formula raw*200/13107 (source leaves physical unit unknown) is consistent with elapsed days, giving 21.97 minutes per bit and 3.998–4.028 days in the observed scan. Calendar time versus accumulated engine/ignition runtime and the reference oil-change/reset event remain unverified. Source: https://github.com/OBDb/Ford-Kuga/blob/3030861dc19a64432052c19028afadf9f82ed00f/signalsets/v3/default.json. This decoder expresses the hypothesized elapsed-days conversion in seconds; retain the raw signal for comparison."
         }
       ]
     },
