@@ -5904,7 +5904,7 @@
             "unit": "kilometers"
           },
           "name": "TEST Distance since oil change",
-          "description": "MY2026 experimental; candidate from iamguido/Land-Rover-Range-Rover-Evoque. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values. Prior Evoque evidence: Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2, raw 4728–4734 (unsigned BE16), delta 6 agrees with estimated driven distance 6.75 km. Oil change event reference not verified."
+          "description": "MY2026 experimental; candidate from iamguido/Land-Rover-Range-Rover-Evoque. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values. Prior Evoque evidence: Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2, raw 4728–4734 (unsigned BE16), delta 6 agrees with estimated driven distance 6.75 km. Oil change event reference not verified.\nMY2026 D200 field observation: 41 positive two-byte replies; the raw counter rises from 101 to 123 while the same ECM odometer DD01 increases by 22 km and both counters then remain unchanged while stationary. This supports a 1 km/bit distance counter. A reset following an oil change has not been observed; the oil-change-specific meaning remains a hypothesis."
         }
       ]
     },
@@ -6123,7 +6123,7 @@
             "unit": "psi"
           },
           "name": "TEST Throttle inlet pressure, desired",
-          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: 78 positive two-byte replies in a MY2026 scan; the existing candidate conversion remains unverified despite plausible values near atmospheric pressure at idle."
+          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. A sample decoded to 103.31 kPa absolute using the existing formula and was close to F470 channel A commanded pressure (103.28 kPa, 3.53 s apart). Agreement near idle supports the hypothesis, but does not independently establish pressure location, target semantics, or agreement under load."
         },
         {
           "id": "DEFENDER_EXP_7E0_0466_B0",
@@ -6134,7 +6134,7 @@
             "unit": "scalar"
           },
           "name": "TEST Throttle inlet pressure, desired (raw B0)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 78 positive two-byte replies in a MY2026 scan; the existing candidate conversion remains unverified despite plausible values near atmospheric pressure at idle."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. A sample decoded to 103.31 kPa absolute using the existing formula and was close to F470 channel A commanded pressure (103.28 kPa, 3.53 s apart). Agreement near idle supports the hypothesis, but does not independently establish pressure location, target semantics, or agreement under load."
         },
         {
           "id": "DEFENDER_EXP_7E0_0466_RAW16",
@@ -6145,7 +6145,7 @@
             "unit": "scalar"
           },
           "name": "TEST Throttle inlet pressure, desired (raw BE16)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 78 positive two-byte replies in a MY2026 scan; the existing candidate conversion remains unverified despite plausible values near atmospheric pressure at idle."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. A sample decoded to 103.31 kPa absolute using the existing formula and was close to F470 channel A commanded pressure (103.28 kPa, 3.53 s apart). Agreement near idle supports the hypothesis, but does not independently establish pressure location, target semantics, or agreement under load."
         }
       ],
       "filter": {
@@ -6419,7 +6419,7 @@
             "unit": "psi"
           },
           "name": "TEST Fuel pressure, high desired",
-          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: 77 positive two-byte replies in a MY2026 scan; response compatibility is demonstrated, but the existing Ford-derived conversion and pressure semantics remain unverified."
+          "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. The Ford-derived scale is equivalent to approximately 10 kPa per bit. A sample decoded to 388.6 bar, matching SAE J1979 F423 rail gauge pressure 0.56 s away; other close steady-idle samples differed by around 1–3%. Dynamic comparisons are asynchronous and can diverge; the requested-pressure interpretation and scaling under load remain experimental."
         },
         {
           "id": "DEFENDER_EXP_7E0_03DC_B0",
@@ -6430,7 +6430,7 @@
             "unit": "scalar"
           },
           "name": "TEST Fuel pressure, high desired (raw B0)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 77 positive two-byte replies in a MY2026 scan; response compatibility is demonstrated, but the existing Ford-derived conversion and pressure semantics remain unverified."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. The Ford-derived scale is equivalent to approximately 10 kPa per bit. A sample decoded to 388.6 bar, matching SAE J1979 F423 rail gauge pressure 0.56 s away; other close steady-idle samples differed by around 1–3%. Dynamic comparisons are asynchronous and can diverge; the requested-pressure interpretation and scaling under load remain experimental."
         },
         {
           "id": "DEFENDER_EXP_7E0_03DC_RAW16",
@@ -6441,7 +6441,7 @@
             "unit": "scalar"
           },
           "name": "TEST Fuel pressure, high desired (raw BE16)",
-          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 77 positive two-byte replies in a MY2026 scan; response compatibility is demonstrated, but the existing Ford-derived conversion and pressure semantics remain unverified."
+          "description": "MY2026 diagnostic alias for the existing experimental DID. Compare raw payload width and candidate decoder; absence of a reading does not establish ECU rejection. Source: existing Defender definition and Evoque B0/BE16 comparison. Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 83 positive two-byte replies in a scan. The Ford-derived scale is equivalent to approximately 10 kPa per bit. A sample decoded to 388.6 bar, matching SAE J1979 F423 rail gauge pressure 0.56 s away; other close steady-idle samples differed by around 1–3%. Dynamic comparisons are asynchronous and can diverge; the requested-pressure interpretation and scaling under load remain experimental."
         }
       ],
       "filter": {
@@ -9707,7 +9707,7 @@
             "unit": "scalar"
           },
           "name": "TEST Main ECU voltage supply (raw B0)",
-          "description": "MY2026 experimental read-only UDS candidate; the Evoque MY2025 returned a decoded first byte, but physical meaning and payload length are not verified. Source: https://github.com/iamguido/Land-Rover-Range-Rover-Evoque/blob/4b30096aee77364d4b6acb6f556d1b38021f5135/signalsets/v3/default.json (Discovery Sport I4 diesel workshop data logger hypothesis; not a confirmed D200 I6 mapping). Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated positive UDS 0x62 replies contain exactly one payload byte. B0 is the applicable raw decoder for the observed ECU; the existing BE16 alias is retained for compatibility but is not applicable to these replies. Voltage units/scale remain unknown."
+          "description": "MY2026 experimental read-only UDS candidate; the Evoque MY2025 returned a decoded first byte, but physical meaning and payload length are not verified. Source: https://github.com/iamguido/Land-Rover-Range-Rover-Evoque/blob/4b30096aee77364d4b6acb6f556d1b38021f5135/signalsets/v3/default.json (Discovery Sport I4 diesel workshop data logger hypothesis; not a confirmed D200 I6 mapping). Unsigned first payload byte. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 12 positive replies contain exactly one payload byte. B0/4 yields 14.5 V when F442 reports 14.34 V 2.81 s away; a later stable 12.5 V sample is near 12.32 V from F442. The one-byte decoder is supported, the 16-bit alias is retained for compatibility but is inapplicable to observed replies, and the voltage hypothesis remains experimental."
         },
         {
           "id": "DEFENDER_EXP_7E0_DD02_RAW16",
@@ -9718,7 +9718,19 @@
             "unit": "scalar"
           },
           "name": "TEST ECU supply candidate (legacy BE16; observed payload is one byte)",
-          "description": "MY2026 experimental read-only UDS candidate; the Evoque MY2025 returned a decoded first byte, but physical meaning and payload length are not verified. Source: https://github.com/iamguido/Land-Rover-Range-Rover-Evoque/blob/4b30096aee77364d4b6acb6f556d1b38021f5135/signalsets/v3/default.json (Discovery Sport I4 diesel workshop data logger hypothesis; not a confirmed D200 I6 mapping). Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: Repeated positive UDS 0x62 replies contain exactly one payload byte. B0 is the applicable raw decoder for the observed ECU; the existing BE16 alias is retained for compatibility but is not applicable to these replies. Voltage units/scale remain unknown."
+          "description": "MY2026 experimental read-only UDS candidate; the Evoque MY2025 returned a decoded first byte, but physical meaning and payload length are not verified. Source: https://github.com/iamguido/Land-Rover-Range-Rover-Evoque/blob/4b30096aee77364d4b6acb6f556d1b38021f5135/signalsets/v3/default.json (Discovery Sport I4 diesel workshop data logger hypothesis; not a confirmed D200 I6 mapping). Unsigned first two payload bytes, big-endian. No physical scaling; not validated on Defender.\nMY2026 D200 field observation: 12 positive replies contain exactly one payload byte. B0/4 yields 14.5 V when F442 reports 14.34 V 2.81 s away; a later stable 12.5 V sample is near 12.32 V from F442. The one-byte decoder is supported, the 16-bit alias is retained for compatibility but is inapplicable to observed replies, and the voltage hypothesis remains experimental."
+        },
+        {
+          "id": "DEFENDER_EXP_7E0_DD02_V",
+          "path": "Battery",
+          "fmt": {
+            "len": 8,
+            "max": 63.75,
+            "div": 4,
+            "unit": "volts"
+          },
+          "name": "TEST Main ECU supply voltage (candidate)",
+          "description": "Experimental MY2026 D200 ECM-only signal. Unsigned first payload byte divided by 4, using the same candidate conversion as the separate 753 DD02 definition. MY2026 D200 field observation: 12 positive replies contain exactly one payload byte. B0/4 yields 14.5 V when F442 reports 14.34 V 2.81 s away; a later stable 12.5 V sample is near 12.32 V from F442. The one-byte decoder is supported, the 16-bit alias is retained for compatibility but is inapplicable to observed replies, and the voltage hypothesis remains experimental. Not a replacement for the standard F442 reading."
         }
       ]
     }
