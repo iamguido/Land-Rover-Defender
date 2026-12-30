@@ -632,9 +632,9 @@
   "signals": [
     {"id": "DEFENDER_EXP_7E0_0488_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "TEST Radiator outlet sensor voltage (raw B0)", "description": "MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0489"}, "freq": 25, "filter": { "from": 2026, "to": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0489"}, "freq": 5,
   "signals": [
-    {"id": "DEFENDER_EXP_7E0_0489_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "TEST Radiator outlet coolant temperature (raw B0)", "description": "MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."}
+    {"id": "DEFENDER_RADIATOR_OUTLET_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Radiator outlet coolant temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "04F7"}, "freq": 25, "filter": { "from": 2026, "to": 2026 },
   "signals": [
@@ -1161,9 +1161,9 @@
     {"id": "DEFENDER_MAF_A", "path": "Engine", "fmt": {"bix": 8,  "len": 16, "max": 2047.96, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass air flow a", "description": "One of two intake tract sensors. Across 1,474 samples A and B sum to 0.88 of the single MAF PID by least squares, but the scatter between individual pairs is large enough that the split between the two is not trustworthy at this polling rate. Use the single MAF PID for anything quantitative. Layout and readings from the Rover Range Rover Velar."},
     {"id": "DEFENDER_MAF_B", "path": "Engine", "fmt": {"bix": 24, "len": 16, "max": 2047.96, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass air flow b", "description": "One of two intake tract sensors. See Mass Air Flow A. Layout and readings from the Rover Range Rover Velar."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F467"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F467"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2024, 2025], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge cooler coolant temp", "description": "The AJ126 runs a separate low-temperature circuit for the supercharger intercooler. Over 135 paired samples this sat 11.7 C above ambient and 24 C below charge air temperature, which is where that circuit belongs. Sensor 1 of the same PID was dropped: it matched the engine coolant PID to 0.0 C. Layout and readings from the Rover Range Rover Velar."}
+    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature, sensor 2", "description": "SAE J1979 PID 67 reports engine coolant temperatures. On the 2026 Defender D200, the second sensor byte agrees with F405 (engine coolant temperature), while the first agrees with 0489 (radiator outlet coolant temperature). Sensor assignment can vary by powertrain. The legacy signal ID and decoder are retained for compatibility."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F468"}, "freq": 120, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
