@@ -839,10 +839,12 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "061B"}, "freq": 1,
   "signals": [
-    {"id": "DEFENDER_QTY_CORR_CYL_1", "path": "Engine", "fmt": {           "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 1"},
-    {"id": "DEFENDER_QTY_CORR_CYL_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 2"},
-    {"id": "DEFENDER_QTY_CORR_CYL_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 3"},
-    {"id": "DEFENDER_QTY_CORR_CYL_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 4"}
+    {"id": "DEFENDER_QTY_CORR_CYL_1", "path": "Engine", "fmt": {           "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 1"},
+    {"id": "DEFENDER_QTY_CORR_CYL_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 2"},
+    {"id": "DEFENDER_QTY_CORR_CYL_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 3"},
+    {"id": "DEFENDER_QTY_CORR_CYL_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 4"},
+    {"id": "DEFENDER_QTY_CORR_CYL_5", "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Fuel quantity correction, cylinder 5", "description": "D200 I6 MY2026 candidate, following the first four fields. In 81 positive replies the DID returned eight signed big-endian 16-bit fields. The first six varied, the last two were zero, and the sum of the first six was -2 to 18 raw counts. Field 5 ranged from 0 to 113 raw counts. Example actual positive UDS payload: 62061BFFB0FFC1FFD400380040004300000000. The same scale as fields 1-4 is used; physical unit and cylinder assignment remain unconfirmed."},
+    {"id": "DEFENDER_QTY_CORR_CYL_6", "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Fuel quantity correction, cylinder 6", "description": "D200 I6 MY2026 candidate, following the first four fields. In 81 positive replies the DID returned eight signed big-endian 16-bit fields. The first six varied, the last two were zero, and the sum of the first six was -2 to 18 raw counts. Field 6 ranged from 0 to 131 raw counts. Example actual positive UDS payload: 62061BFFB0FFC1FFD400380040004300000000. The same scale as fields 1-4 is used; physical unit and cylinder assignment remain unconfirmed."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "070D"}, "freq": 30, "filter": { "from": 2026, "to": 2026 },
   "signals": [
