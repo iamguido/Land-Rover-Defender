@@ -846,6 +846,10 @@
     {"id": "DEFENDER_QTY_CORR_CYL_5", "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Fuel quantity correction, cylinder 5", "description": "D200 I6 MY2026 candidate, following the first four fields. In 81 positive replies the DID returned eight signed big-endian 16-bit fields. The first six varied, the last two were zero, and the sum of the first six was -2 to 18 raw counts. Field 5 ranged from 0 to 113 raw counts. Example actual positive UDS payload: 62061BFFB0FFC1FFD400380040004300000000. The same scale as fields 1-4 is used; physical unit and cylinder assignment remain unconfirmed."},
     {"id": "DEFENDER_QTY_CORR_CYL_6", "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Fuel quantity correction, cylinder 6", "description": "D200 I6 MY2026 candidate, following the first four fields. In 81 positive replies the DID returned eight signed big-endian 16-bit fields. The first six varied, the last two were zero, and the sum of the first six was -2 to 18 raw counts. Field 6 ranged from 0 to 131 raw counts. Example actual positive UDS payload: 62061BFFB0FFC1FFD400380040004300000000. The same scale as fields 1-4 is used; physical unit and cylinder assignment remain unconfirmed."}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "064E"}, "freq": 1,
+  "signals": [
+    {"id": "DEFENDER_LOW_FUEL_PRESSURE_064E", "path": "Engine", "fmt": { "len": 16, "max": 32767.5, "div": 2, "unit": "kilopascal" }, "name": "Low side fuel rail pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "070D"}, "freq": 30, "filter": { "from": 2026, "to": 2026 },
   "signals": [
     {"id": "DEFENDER_EXP_7E0_070D_1", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "celsius" }, "name": "TEST Transfer case fluid temperature", "description": "MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."}
@@ -1156,6 +1160,10 @@
   "signals": [
     {"id": "DEFENDER_SEC_O2_TRIM_B2", "path": "Fuel", "fmt": { "len": 8, "max": 99.2, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Long term secondary O2 trim B2", "description": "SAE J1979 PID 58, the bank 2 counterpart to PID 56. Previously carried as an undecoded raw byte and briefly deleted on the mistaken reading that its single logged reply was a negative response; 62F458 7F is a positive reply meaning -0.78%. Layout and readings from the XK."}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F45B"}, "freq": 5,
+  "signals": [
+    {"id": "DEFENDER_BAT_SOC_ECM", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Hybrid battery pack remaining charge"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F466"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "DEFENDER_MAF_A", "path": "Engine", "fmt": {"bix": 8,  "len": 16, "max": 2047.96, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass air flow a", "description": "One of two intake tract sensors. Across 1,474 samples A and B sum to 0.88 of the single MAF PID by least squares, but the scatter between individual pairs is large enough that the split between the two is not trustworthy at this polling rate. Use the single MAF PID for anything quantitative. Layout and readings from the Rover Range Rover Velar."},
@@ -1174,17 +1182,9 @@
   "signals": [
     {"id": "DEFENDER_BOOST_A", "path": "Engine", "fmt": {"bix": 24, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Manifold pressure, fine", "description": "SAE J1979 PID 70 channel A. Over 525 samples it tracks the 1 kPa manifold pressure PID to within 1.3 kPa on average, so it is the same measurement at 1/32 kPa resolution, not a separate pre-throttle sensor. The other three channels the PID defines read a constant zero and have been removed. Layout and readings from the Rover Range Rover Velar."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F45B"}, "freq": 5,
-  "signals": [
-    {"id": "DEFENDER_BAT_SOC_ECM", "path": "Battery", "fmt": {"len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent"}, "name": "Hybrid battery pack remaining charge"}
-  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "FD8A"}, "freq": 30,
   "signals": [
-    {"id": "DEFENDER_DPF_REGEN_DIST_FD8A", "path": "Engine", "fmt": {"len": 16, "max": 653.9, "mul": 0.009977908, "unit": "kilometers"}, "name": "Distance since last complete DPF regeneration"}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "064E"}, "freq": 1,
-  "signals": [
-    {"id": "DEFENDER_LOW_FUEL_PRESSURE_064E", "path": "Engine", "fmt": {"len": 16, "max": 32767.5, "div": 2, "unit": "kilopascal"}, "name": "Low side fuel rail pressure"}
+    {"id": "DEFENDER_DPF_REGEN_DIST_FD8A", "path": "Engine", "fmt": { "len": 16, "max": 653.9, "mul": 0.009977908, "unit": "kilometers" }, "name": "Distance since last complete DPF regeneration"}
   ]},
 { "hdr": "7E1", "cmd": {"22": "1E12"}, "freq": 8, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
@@ -1322,6 +1322,18 @@
   "signals": [
     {"id": "DEFENDER_CABIN_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4801"}, "freq": 5,
+  "signals": [
+    {"id": "DEFENDER_BAT_SOC_4801", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 500, "unit": "percent" }, "name": "Battery state of charge"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4845"}, "freq": 5,
+  "signals": [
+    {"id": "DEFENDER_BAT_SOC_DISPLAY", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Battery state of charge, displayed"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4848"}, "freq": 15,
+  "signals": [
+    {"id": "DEFENDER_BAT_ENERGY_REMAINING", "path": "Battery", "fmt": { "len": 16, "max": 131.07, "div": 500, "unit": "kilowattHours" }, "name": "Battery energy remaining"}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4903"}, "freq": 5, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
     {"id": "DEFENDER_HVB_CELL_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 32767, "unit": "millivolts" }, "name": "Cell voltage, maximum"}
@@ -1368,19 +1380,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "F45B"}, "freq": 5,
   "signals": [
-    {"id": "DEFENDER_BAT_SOC_BMS", "path": "Battery", "fmt": {"len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent"}, "name": "Hybrid battery pack remaining charge from battery module"}
-  ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4801"}, "freq": 5,
-  "signals": [
-    {"id": "DEFENDER_BAT_SOC_4801", "path": "Battery", "fmt": {"len": 16, "max": 100, "div": 500, "unit": "percent"}, "name": "Battery state of charge"}
-  ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4845"}, "freq": 5,
-  "signals": [
-    {"id": "DEFENDER_BAT_SOC_DISPLAY", "path": "Battery", "fmt": {"len": 8, "max": 100, "div": 2, "unit": "percent"}, "name": "Battery state of charge, displayed"}
-  ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4848"}, "freq": 15,
-  "signals": [
-    {"id": "DEFENDER_BAT_ENERGY_REMAINING", "path": "Battery", "fmt": {"len": 16, "max": 131.07, "div": 500, "unit": "kilowattHours"}, "name": "Battery energy remaining"}
+    {"id": "DEFENDER_BAT_SOC_BMS", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Hybrid battery pack remaining charge from battery module"}
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "498F"}, "freq": 1, "filter": { "from": 2020 },
   "signals": [
