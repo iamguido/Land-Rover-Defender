@@ -38,10 +38,6 @@
   "signals": [
     {"id": "DEFENDER_SUSPENSION_HEIGHT_REAR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height rear"}
   ]},
-{ "hdr": "720", "rax": "728", "dbg": true, "cmd": {"22": "EEFD"}, "freq": 30,
-  "signals": [
-    {"id": "DEFENDER_DTE_IPC", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to empty from instrument cluster"}
-  ]},
 { "hdr": "726", "dbg": true, "cmd": {"22": "FD2A"}, "freq": 1, "filter": { "from": 2020 },
   "signals": [
     {"id": "DEFENDER_BRAKE", "path": "Control", "fmt": { "len": 8, "max": 1, "unit": "scalar" }, "name": "Brake"}
@@ -1177,14 +1173,6 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F470"}, "freq": 120,
   "signals": [
     {"id": "DEFENDER_BOOST_A", "path": "Engine", "fmt": {"bix": 24, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Manifold pressure, fine", "description": "SAE J1979 PID 70 channel A. Over 525 samples it tracks the 1 kPa manifold pressure PID to within 1.3 kPa on average, so it is the same measurement at 1/32 kPa resolution, not a separate pre-throttle sensor. The other three channels the PID defines read a constant zero and have been removed. Layout and readings from the Rover Range Rover Velar."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "4194"}, "freq": 30,
-  "signals": [
-    {"id": "DEFENDER_DTE_CALC", "path": "Trips", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Distance to empty, calculated"}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "4195"}, "freq": 30,
-  "signals": [
-    {"id": "DEFENDER_DTE_DISPLAY", "path": "Trips", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Distance to empty, displayed"}
   ]},
 { "hdr": "7E1", "cmd": {"22": "1E12"}, "freq": 8, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
