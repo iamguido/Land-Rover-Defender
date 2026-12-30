@@ -8,23 +8,23 @@
   "commands": [
 { "hdr": "710", "cmd": {"22": "3B03"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_FR", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure front right"}
+    {"id": "DEFENDER_SUSPENSION_PRES_FR", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure front right", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B04"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_FL", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure front left"}
+    {"id": "DEFENDER_SUSPENSION_PRES_FL", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure front left", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B05"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_RR", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear right"}
+    {"id": "DEFENDER_SUSPENSION_PRES_RR", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear right", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B06"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_RL", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear left"}
+    {"id": "DEFENDER_SUSPENSION_PRES_RL", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear left", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B3C"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height mode", "description": "Observed on the Defender L663: 1 = normal height, 2 = off-road height, 4 = access height. The owner measured approximately +40 mm and -40 mm relative to normal with a tape measure, consistent with Off-Road 1 and Access. Other codes and Off-Road 2 were not verified; retain the raw mode value."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B4D"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
@@ -32,11 +32,11 @@
   ]},
 { "hdr": "710", "cmd": {"22": "3B71"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT_FRONT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height front"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT_FRONT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height front", "description": "Raw front height sensor reading. On the Defender L663, the value increases when the vehicle rises and decreases when it lowers. No universal conversion to millimeters has been verified."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B72"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT_REAR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height rear"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT_REAR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height rear", "description": "Raw rear height sensor reading. On the Defender L663, the value decreases when the vehicle rises and increases when it lowers. No universal conversion to millimeters has been verified."}
   ]},
 { "hdr": "726", "dbg": true, "cmd": {"22": "FD2A"}, "freq": 1, "filter": { "from": 2020 },
   "signals": [
